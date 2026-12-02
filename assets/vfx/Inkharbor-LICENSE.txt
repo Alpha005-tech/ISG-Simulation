@@ -1,0 +1,93 @@
+Ember Flipbooks Vol. 2 - Licence
+Version 1.0, 2026
+Licensor: Inkharbor Studio ("we", "us")
+Copyright (c) 2026 Inkharbor Studio
+
+By downloading or using the Asset you agree to this licence. It applies whether
+or not any particular part of the Asset is protected by copyright in your
+country (see section 8).
+
+1. Definitions
+
+   "Asset" means every file in the Ember Flipbooks Vol. 2 download: the PNG sprite sheets,
+   frame images, effects.json, the documentation, and any modified version
+   or part of them.
+
+   "You" means the person, or the single company or organisation, that bought
+   the Asset from an official Ember Flipbooks Vol. 2 store page.
+
+   "Product" means a game, app, interactive experience, film, video or other
+   finished work that you make, in which the Asset is one component and not the
+   main thing being offered.
+
+2. What you may do
+
+   2.1 Use the Asset in any number of Products, personal or commercial, free
+       or paid, worldwide, with no time limit and no royalty.
+   2.2 Modify the Asset for use in your Products.
+   2.3 Distribute the Asset as part of a built or exported Product. the sheets get packed into
+       your game's files; that is fine, as long as you do not also offer the
+       Asset's files separately as loose files others can reuse.
+   2.4 Show what the Asset produces anywhere: screenshots, trailers, streams,
+       store pages, devlogs and tutorials, as long as you do not publish the
+       Asset's source files (see 4.2).
+   2.5 Keep the Asset in private repositories and private backups, and share it
+       with the people covered in section 3.
+   Credit is appreciated but not required.
+
+3. Who one purchase covers
+
+   3.1 If you are an individual: you.
+   3.2 If you are a company or organisation: your employees and contractors,
+       while they work on your Products.
+   3.3 If several independent people make one Product together without a
+       company (for example a game jam team), one purchase covers everyone on
+       that team, for that Product only.
+   3.4 A publisher or porting partner may handle the Asset as needed to
+       publish, port or maintain a Product made under this licence.
+
+4. What you may not do
+
+   4.1 Sell, give away, share, sublicense or publish the Asset or any of its
+       files on their own, in original or modified form, including inside
+       another asset pack, template, starter kit, plugin, add-on, tool,
+       library, VFX or particle pack, or tutorial project, paid or free.
+   4.2 Put the Asset's files in a public repository, public download or file
+       share. If your Product's source code is public, leave the Asset's files
+       out (for example, exclude the sprite sheet folder from the repository)
+       and point users to the store page.
+   4.3 Use the Asset in a Product whose main purpose is to let its users make,
+       edit or export visual effects for their own projects.
+   4.4 Claim that you made the Asset.
+
+5. Ending the licence
+
+   If you break section 4, this licence ends automatically and you must stop
+   using and delete the Asset. Products you released in line with this licence
+   before then may stay on sale.
+
+6. Transfer
+
+   You may not transfer this licence, except together with a Product (for
+   example when you sell a game and its rights to another company), and then
+   only for that Product.
+
+7. No warranty
+
+   The Asset is provided "as is", without warranty of any kind, to the extent
+   the law allows. We are not liable for damage arising from its use, to the
+   extent the law allows. Nothing in this licence limits rights you have under
+   consumer law in your country. Refunds are handled under the store's refund
+   policy.
+
+8. How the Asset was made
+
+   The effects, code and documentation were created with AI assistance
+   (Anthropic's Claude), directed, tested and reviewed by the licensor. Frames were rendered from new particle effects built with the Ember VFX 3D shaders in Godot 4.7.
+   Some countries do not grant copyright in AI-generated material. This licence
+   is also an agreement between you and us, and its terms apply to your use of
+   the Asset either way.
+
+9. Third-party material
+
+   The Asset contains no third-party code, textures or fonts.
